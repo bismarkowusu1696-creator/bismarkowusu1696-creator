@@ -2,15 +2,15 @@
 
 **STEM instructor and aspiring computer engineer · Accra, Ghana**
 
-I teach students how to connect sensors, write their first Arduino programs and make things move. My own projects combine electronics and software, from a phone-controlled delivery vehicle to a web app for managing classes.
+I teach students how to connect sensors, write their first Arduino programs and make things move. My own projects combine electronics and software, from a phone-controlled vehicle for transporting machinery to a web app for managing classes.
 
 ## Selected projects
 
-### Blue Drive · Classroom delivery vehicle
+### Blue Drive · Industrial transport vehicle
 
-I built a small vehicle to carry classroom supplies. A phone sends commands over Bluetooth to an ESP32, which controls the motors, lights and horn.
+I built Blue Drive as a prototype for moving machinery between workstations in industrial facilities. The operator steers the vehicle from a phone over Bluetooth. An ESP32 receives the commands and controls the motors, lights and horn.
 
-One design question was what the vehicle should do if the phone stops sending commands. I added a one-second command timeout so the vehicle stops instead of continuing on its last instruction.
+I programmed the ESP32 to stop the motors if it receives no command for one second. This prevents the vehicle from continuing on its last command if the Bluetooth connection drops.
 
 ### FloodGuard Ghana · Water-level monitoring prototype
 
